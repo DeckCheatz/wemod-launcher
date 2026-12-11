@@ -2,16 +2,16 @@
 
 **The legacy 1.x launcher is currently on version 1.544.**
 
-## Project Status (November 2026)
+## Project Status (December 2026)
 
 > [!WARNING]
-> This project is being wound down. The app is now called Wand (formerly WeMod). Wand 12.x introduced integrity checks that depend on Windows file-signing certificate APIs that Wine/Proton do not implement. As a result, this launcher cannot load game mods with Wand 12.x. The Wand team has said it does not plan to reverse these changes and has its own plans for official Linux support. The pre-rename WeMod 11.x release is being deprecated and will not work with Wand's services indefinitely. The Wand team has not said how long it will continue to work, so this launcher cannot offer a lasting workaround.
+> This project has been sunset, and this repository is now archived. The app is now called Wand (formerly WeMod). Wand 12.x introduced integrity checks that depend on Windows file-signing certificate APIs that Wine/Proton do not implement. As a result, this launcher cannot load game mods with Wand 12.x. The Wand team has said it does not plan to reverse these changes and has its own plans for official Linux support. The pre-rename WeMod 11.x release is being deprecated and will not work with Wand's services indefinitely. The Wand team has not said how long it will continue to work, so this launcher cannot offer a lasting workaround.
 >
-> We do not plan to continue the launcher or its rewrite. The repository has not yet been archived; remaining closeout work is tracked in [issue #362](https://github.com/DeckCheatz/wemod-launcher/issues/362).
+> We do not plan to continue the launcher or its rewrite. This README, including the legacy setup and troubleshooting information below, is retained for historical reference only.
 
 ## Quick Jump
 
-* [Project Status](#project-status-november-2026)
+* [Project Status](#project-status-december-2026)
 * [Disclaimer](#disclaimer)
 * [Official Wand Support](#official-wand-support)
 * [Legacy Setup Guide](#legacy-setup-guide-unsupported)
